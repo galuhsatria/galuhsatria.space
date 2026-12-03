@@ -5,7 +5,7 @@ import FadeBorder from '../../components/FadeBorder';
 import Breadcrumbs from '../../components/Breadcrumbs';
 import { t, type Lang } from '../../i18n';
 import { projects } from '../../data/projects';
-import { revealHeading, revealItem } from '../../lib/motion';
+import { revealHeading } from '../../lib/motion';
 import {
   SITE_NAME,
   WEBSITE_ID,
